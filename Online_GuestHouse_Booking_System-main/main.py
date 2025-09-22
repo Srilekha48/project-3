@@ -227,7 +227,7 @@ def AddBaseAdmin():
     for i in amenities:
         db.session.add(i)
         db.session.commit()
-    admin = User(id=0, firstname="devichand",lastname="budagam", email="devichand579@gmail.com",username="devichand", password="Devichand@123", address="Bhadrachalam , Telangana", age=19, gender="Male", rollstd="GH001",usertype="Admin")
+    admin = User(id=0, firstname="srilekha",lastname="mandyakedi", email="mandyasrilekha48@gmail.com",username="srilekha", password="Srilekha@48", address="Bhadrachalam , Telangana", age=19, gender="Male", rollstd="GH001",usertype="Admin")
     val=Authentication(id=0,val=1)
     db.session.add(admin)
     db.session.add(val)
